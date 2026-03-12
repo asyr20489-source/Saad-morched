@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/morched.css">
+    <script src="js/respond.min.js"></script>
+    <script src="js/html5shiv.min.js"></script>
+</head>
+<body>
+    
+
+
+<nav class="navbar navbar-expand-lg fixed-top " data-bs-theme="dark">
+  <div class="container">
+    <h1 class="navbar-brand " >مرشد وكالة مسافر</h1>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#open"
+     data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="open">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item mx-2">
+          <a class="nav-link active" aria-current="page" href="الرئيسية.html">الرئيسية</a>
+        </li>
+              <li class="nav-item mx-2">
+          <a class="nav-link active" aria-current="page" href="ادارة الرحلات.html">إدارة الرحلات</a>
+        </li>
+            
+              <li class="nav-item mx-2">
+          <a class="nav-link active" aria-current="page" href="الاسالة.html"> الأسئلة الشائعة والتواصل</a>
+        </li>
+ 
+          <li class="nav-item mx-2">
+          <a class="nav-link active" aria-current="page" href="طلب توظيف.html">   طلب التوظيف</a>
+        </li>  
+        
+        <li class="nav-item mx-2">
+          <a class="nav-link active" aria-current="page" href="index.html">خروج</a>
+        </li>
+        
+       
+        
+      </ul>
+      <form class="d-flex" role="search" >
+               <button class="btn btn-success" type="submit">  <a href="الاسالة.html"> تواصل مع الادارة</a> </button>
+
+      </form>
+    </div>
+  </div>
+</nav>
+    
+
+    
+
+
+
+
+  <!-- جدول الرحلات اليومية -->
+  <section id="جدول" class="container ds mb-3 mt-3">
+    <div class="section-title">جدول الرحلات اليومية </div>
+    <div class="schedule-table p-2">
+      <table class="table table-bordered align-middle mb-0">
+        <thead>
+          <tr>
+            <th>الوجهة</th>
+            <th>التاريخ</th>
+            <th>عدد السياح</th>
+            <th>وقت الانطلاق</th>
+            <th>ملاحظة الإدارة</th>
+            <th>عملياتك</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td> رحلة كندا الدراسية</td>
+            <td>2026-03-01</td>
+            <td>25</td>
+            <td>09:00 صباحاً</td>
+            <td>اللقاء في ساحة الفندق</td>
+            <td class="action-btns d-flex justify-content-center">
+              <button class="btn btn-sm btn-outline-success"><i class="bi bi-calendar-check"></i> تأكيد الحضور</button>
+              <button class="btn btn-sm btn-outline-info"><i class="bi bi-chat-dots"></i> إرسال إشعار</button>
+              <button class="btn btn-sm btn-outline-warning"><i class="bi bi-flag"></i> تقرير</button>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>رحلة المانيا الدراسية </td>
+            <td>2026-03-03</td>
+            <td>12</td>
+            <td>02:00 ظهرًا</td>
+            <td>-</td>
+            <td class="action-btns d-flex justify-content-center">
+              <button class="btn btn-sm btn-outline-success">تأكيد الحضور</button>
+              <button class="btn btn-sm btn-outline-info">إرسال إشعار</button>
+              <button class="btn btn-sm btn-outline-warning">تقرير</button>
+            </td>
+          </tr>
+          <tr>
+            <td>إسطنبول (جولة عائلية)</td>
+            <td>2026-03-04</td>
+            <td>7</td>
+            <td>10:30 صباحاً</td>
+            <td>سوف ينضم أطفال (ملحق إضافي)</td>
+            <td class="action-btns d-flex justify-content-center">
+              <button class="btn btn-sm btn-outline-success">تأكيد الحضور</button>
+              <button class="btn btn-sm btn-outline-info">إشعار</button>
+              <button class="btn btn-sm btn-outline-warning">تقرير</button>
+            </td>
+          </tr>
+           <tr>
+            <td>رحلة  جبال النمسا </td>
+            <td>2026-03-07</td>
+            <td>15</td>
+            <td>05:00 فجرا</td>
+            <td>التاكد من ادوات التسلق قبل الانطلاق</td>
+            <td class="action-btns d-flex justify-content-center">
+              <button class="btn btn-sm btn-outline-success">تأكيد الحضور </button>
+              <button class="btn btn-sm btn-outline-info">إرسال إشعار</button>
+              <button class="btn btn-sm btn-outline-warning">تقرير</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+
+ <!-- تفاصيل الرحلات -->
+  <section id="الرحلات" class="container d mb-4 mt-3">
+    <div class="section-title">تفاصيل الرحلات القادمة</div>
+    <div class="container">
+      <div class="trips-grid">
+        <!-- رحلة 1 -->
+        <div class="trip-card shadow">
+          <div style="position:relative;cursor:pointer;" data-bs-toggle="modal" data-bs-target="#tripModal1">
+            <img src="img/المانيا.jpg " alt=" ">
+                        <div class="trip-label bg-warning" style="color:#222;">دراسية</div>
+
+          </div>
+          <div class="trip-card-body">
+            <div class="trip-name">  الرحلة الدراسية /المانيا</div>
+            <div class="trip-meta">2026-03-03 | 12 سائح</div>
+            <div class="trip-desc">     اخذ الطلاب وتريفهم على أهم المعالم السياحية ويشرح لم تاريخها وثقافتها بطريقة ممتعة ومفيدةاكتشاف التعليم المتقدم والثقافة الأوروبية</div>
+            <div class="card-btns">
+              <a data-bs-toggle="modal" data-bs-target="#tripModal1" class="btn btn-link p-0">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <!-- رحلة 2 -->
+        <div class="trip-card shadow">
+          <div style="position:relative;cursor:pointer;" data-bs-toggle="modal" data-bs-target="#tripModal2">
+            <img src="img/النمسا1.jpg" alt="">
+            <div class="trip-label bg-success">مغامرات</div>
+          </div>
+          <div class="trip-card-body">
+            <div class="trip-name">تجوال في جبال النمسا</div>
+            <div class="trip-meta">2026-03-07 | 15 سائح</div>
+            <div class="trip-desc"> الذهاب لاستكشاف جمال السياحة الجبلية في النمسا بين قمم الجبال والمناظر الطبيعية تنظيم جولة المشي والتسلق بين القرى الجبلية</div>
+            <div class="card-btns">
+              <a data-bs-toggle="modal" data-bs-target="#tripModal2" class="btn btn-link p-0">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <!-- رحلة 3 -->
+        <div class="trip-card shadow">
+          <div style="position:relative;cursor:pointer;" data-bs-toggle="modal" data-bs-target="#tripModal3">
+            <img src="img/كندا2.jpg" alt="">
+            <div class="trip-label bg-warning" style="color:#222;">دراسية</div>
+          </div>
+          <div class="trip-card-body">
+            <div class="trip-name">  رحلة كندا الدراسية</div>
+            <div class="trip-meta">2026-03-01 | 25 سائح</div>
+            <div class="trip-desc">زيارة أهم المعالم الأثرية وجدولة الجولات للمجموعة يساعد الطلاب على اكتشاف الأماكن الجديدة ويقدم لهم معلومات مفيدة عن البلد</div>
+            <div class="card-btns">
+              <a data-bs-toggle="modal" data-bs-target="#tripModal3" class="btn btn-link p-0">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <!-- رحلة 4 -->
+        <div class="trip-card shadow">
+          <div style="position:relative;cursor:pointer;" data-bs-toggle="modal" data-bs-target="#tripModal4">
+            <img src="img/تركيا2.jpg" alt="">
+            <div class="trip-label" style="background:#db28a7;">عائلية</div>
+          </div>
+          <div class="trip-card-body">
+            <div class="trip-name">جولة إسطنبول العائلية</div>
+            <div class="trip-meta">2026-03-04 | 7 سائح</div>
+            <div class="trip-desc">اصطحاب السياح في جولة ممتعة داخل اسطنبول للتعرف على أشهر معالمها يوم عائلي بين الحدائق والمعالم للأطفال والعائلات</div>
+            <div class="card-btns">
+              <a data-bs-toggle="modal" data-bs-target="#tripModal4" class="btn btn-link p-0">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--  تفاصيل الرحلات  -->
+  <div class="modal fade" id="tripModal1" tabindex="-1" aria-labelledby="tripModalLabel1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title" id="tripModalLabel1"> جولة في جامعة المانيا</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+    <div class="modal-body">
+      <img src="img/جامعات-ألمانية-سهلة-القبول-3-1.jpg" class="mb-3 w-100 rounded" style="max-height:220px;object-fit:cover;">
+      <ul>
+        <li>اللقاء: بهو الفندق 1:15 ظهراً</li>
+        <li>الأدوار: توزيع منشورات السلامة قبل الوصول للشاطئ</li>
+        <li>نشاط اليوم: غوص، جولة بحرية، أمسية</li>
+        <li>تواصل مع الإدارة للطوارئ عبر التطبيق الرسمي</li>
+      </ul>
+      <div class="alert alert-info mt-3">يرجى استلام كشوف حضور السياح أولاً!</div>
+    </div>
+    <div class="modal-footer">
+         <div class="bok "> <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button></div>
+    </div>
+    </div></div>
+  </div>
+
+
+  <div class="modal fade" id="tripModal2" tabindex="-1" aria-labelledby="tripModalLabel2" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title" id="tripModalLabel2">جبال مدية النمسا</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+    <div class="modal-body">
+      <img src="img/جبال النمسا.jpg" class="mb-3 w-100 rounded" style="max-height:220px;object-fit:cover;">
+      <ul>
+        <li>اللقاء: مدخل المحطة الجبلية 7:30 صباحاً</li>
+        <li>خطة اليوم: تثبيت المجموعة، تعريف بالمسار، تصوير</li>
+        <li>معدات أمان إجبارية؛ راجع قائمة الأدوات!</li>
+        <li>الاتصال باللوجستيك للطوارئ</li>
+      </ul>
+      <div class="alert alert-success mt-3">يرجى التأكد من حضور الكل قبل الانطلاق!</div>
+    </div>
+    <div class="modal-footer">
+         <div class="bok "> <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button></div>
+    </div>
+    </div></div>
+  </div>
+
+
+  <div class="modal fade" id="tripModal3" tabindex="-1" aria-labelledby="tripModalLabel3" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title" id="tripModalLabel3">  جولة في جامعة كندا</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+    <div class="modal-body">
+      <img src="img/جامعة كندا.jpg" class="mb-3 w-100 rounded" style="max-height:220px;object-fit:cover;">
+      <ul>
+        <li>لقاء بالمجموعة الساعة 09:00 صباحاً / حافلة خاصة</li>
+        <li>ترتيب زيارة المتاحف والغداء الساعة 01:30</li>
+        <li>جولات تاريخية وإجابة الاستفسارات للسياح</li>
+      </ul>
+      <div class="alert alert-warning mt-3">يرجى مراجعة تعليمات الأمن قبل بدء اليوم.</div>
+    </div>
+    <div class="modal-footer">
+         <div class="bok "> <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button></div>
+    </div>
+    </div></div>
+  </div>
+
+
+  <div class="modal fade" id="tripModal4" tabindex="-1" aria-labelledby="tripModalLabel4" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg"> 
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title" id="tripModalLabel4">جولة إسطنبول العائلية</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+    <div class="modal-body">
+      <img src="img/تركيا3.jpg" class="mb-3 w-100 rounded" style="max-height:220px;object-fit:cover;">
+      <ul>
+        <li>مكان اللقاء: أمام بوابة الفندق 10:00 صباحاً</li>
+        <li>أنشطة أطفال: ألعاب/ورش تعليمية</li>
+        <li>الأطفال المشاركون 13 – أولوية للسلامة</li>
+      </ul>
+      <div class="alert alert-primary mt-3">أنشطة خاصة للأطفال والعائلات. تواصل مع المنسق للنقل.</div>
+    </div>
+    <div class="modal-footer">
+         <div class="bok "> <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button></div>
+    </div>
+    </div></div>
+  </div>
+
+
+
+
+
+
+   <footer>
+            
+<div class="container mt-4">
+  <div class="row">
+
+  <div class="nm2 col-12  col-md-12 col-lg-4 mb-4 order-1">
+      <div class="contact p-3">
+        <div class="d-flex align-items-center flex-nowarp">
+          <div class=" cont-text">
+    <h3> وكالة مسافر</h3>
+    <p> توفر مرشدين سياحيين محترفين لمرافقة المسافرين وتعريفهم بأجمل المعالم السياحية وتقديم معلومات مفيدة لضمان رحلة ممتعة وامنة</p>          </div>
+         
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+    <div class="nm1 col-12 col-md-6 col-lg-4 mb-4 ">
+      <div class="contact p-3">
+        <div class="d-flex align-items-center flex-nowarp">
+          <div class=" cont-text">
+    <h3>تواصل مع الادارة</h3>
+    
+  
+
+
+
+
+
+
+<div class="container mt-4">
+  <div class="row">
+
+     <div class="col-lg-12 ">
+      <div class="cont1 ">
+        <div class="d-flex align-items-center flex-nowarp">
+          <div class=" cont1-text"style="width: 70%;">
+    <p>mosafer@gmail.com <br>  saad@gmail.com</p>          </div>
+          <div class=" im" style="width: 30%;">
+            <img src="img/e.png"
+                 class="img-fluid"
+                 alt="صورة">
+          </div>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-lg-12 ">
+      <div class="cont1">
+        <div class="d-flex align-items-center flex-nowarp">
+          <div class=" cont1-text"style="width: 70%;">
+    <p>+967 772 158 967 <br>  +967 780 035 339</p>         </div>
+          <div class=" im" style="width: 30%;">
+            <img src="img/h.png"
+                 class="img-fluid"
+                 alt="صورة">
+          </div>
+        </div>
+      </div>
+    </div>
+
+   
+     <div class="col-lg-12 ">
+      <div class="cont1 ">
+        <div class="d-flex align-items-center flex-nowarp">
+          <div class=" cont1-text"style="width: 70%;">
+   
+    <p>اليمن - صنعاءالامانه - شارع الزبيري - امام سبافون</p>          </div>
+          <div class=" im" style="width: 30%;">
+            <img src="img/l.png"
+                 class="img-fluid"
+                 alt="صورة">
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+   
+    
+  </div>
+         
+        </div>
+      </div>
+    </div>
+
+     
+
+   <div class="nm3 col-12 col-md-6 col-lg-4 mb-4 ">
+      <div class="contact p-3">
+        <div class="d-flex align-items-center flex-nowarp">
+          <div class=" cont-text">
+    <h3> أدوات المرشد</h3>
+    <a class="as" href="الرئيسية.html">الرئيسية</a>
+            <a href="ادارة الرحلات.html"> ادارة الرحلات</a>
+                            <a href="الاسالة.html">  الاسالة الشائعة</a>
+                            <a href="طلب توظيف.html">   طلب التوظيف</a>
+
+                            <a href="الاسالة.html">   تواصل مع الادارة</a>
+
+
+   </div>
+         
+        </div>
+      </div>
+    </div>
+ 
+   
+
+  </div>
+</div>
+<div class="end " > <p>© 2026 مرشد وكالة مسافر. جميع الحقوق محفوظة </p> 
+
+<a href="#"><i class="fa-brands fa-facebook"></i></a>
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+<a href="#"><i class="fa-brands fa-whatsapp"></i></a></div>
+
+            </footer>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery-4.0.0.min.js"></script>
+</body>
+</html>
